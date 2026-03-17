@@ -1,0 +1,356 @@
+# SoakPlanet - Hot Springs Directory
+> Every hot spring in America. Mapped, reviewed, and ready for you.
+
+## About
+SoakPlanet is the most comprehensive hot springs directory in the United States, featuring 284 hot springs across 25 states. We provide detailed information including temperatures, pricing, accessibility, amenities, and visitor tips for every thermal spring.
+
+## Key Pages
+- Homepage: https://soakplanet.com/
+- All Springs: https://soakplanet.com/springs
+- About: https://soakplanet.com/about
+
+## States Covered (25)
+- AK: https://soakplanet.com/states/ak
+- AR: https://soakplanet.com/states/ar
+- AZ: https://soakplanet.com/states/az
+- CA: https://soakplanet.com/states/ca
+- CO: https://soakplanet.com/states/co
+- FL: https://soakplanet.com/states/fl
+- GA: https://soakplanet.com/states/ga
+- HI: https://soakplanet.com/states/hi
+- ID: https://soakplanet.com/states/id
+- IL: https://soakplanet.com/states/il
+- IN: https://soakplanet.com/states/in
+- MT: https://soakplanet.com/states/mt
+- NC: https://soakplanet.com/states/nc
+- NM: https://soakplanet.com/states/nm
+- NV: https://soakplanet.com/states/nv
+- NY: https://soakplanet.com/states/ny
+- OR: https://soakplanet.com/states/or
+- PA: https://soakplanet.com/states/pa
+- SD: https://soakplanet.com/states/sd
+- TX: https://soakplanet.com/states/tx
+- UT: https://soakplanet.com/states/ut
+- VA: https://soakplanet.com/states/va
+- WA: https://soakplanet.com/states/wa
+- WV: https://soakplanet.com/states/wv
+- WY: https://soakplanet.com/states/wy
+
+## Spring Count by State
+- AK: 10 springs
+- AR: 3 springs
+- AZ: 16 springs
+- CA: 64 springs
+- CO: 31 springs
+- FL: 2 springs
+- GA: 2 springs
+- HI: 2 springs
+- ID: 27 springs
+- IL: 2 springs
+- IN: 2 springs
+- MT: 26 springs
+- NC: 1 springs
+- NM: 13 springs
+- NV: 27 springs
+- NY: 2 springs
+- OR: 17 springs
+- PA: 1 springs
+- SD: 1 springs
+- TX: 4 springs
+- UT: 10 springs
+- VA: 1 springs
+- WA: 8 springs
+- WV: 3 springs
+- WY: 9 springs
+
+## Data Coverage
+- Total Springs: 284
+- States: 25
+- Information per spring: name, location, temperature, type (natural/developed), difficulty, price range, best season, crowd level, amenities, description, tips
+- Updated: March 2026
+
+## Complete Spring Listing
+- Strawberry Park Hot Springs (Steamboat Springs, CO): https://soakplanet.com/springs/strawberry-park-hot-springs
+- Dunton Hot Springs (Dolores, CO): https://soakplanet.com/springs/dunton-hot-springs
+- Ojo Caliente Mineral Springs (Ojo Caliente, NM): https://soakplanet.com/springs/ojo-caliente
+- Esalen Institute (Big Sur, CA): https://soakplanet.com/springs/esalen-institute
+- Wilbur Hot Springs (Williams, CA): https://soakplanet.com/springs/wilbur-hot-springs
+- Travertine Hot Springs (Bridgeport, CA): https://soakplanet.com/springs/travertine-hot-springs
+- Hot Creek Geological Site (Mammoth Lakes, CA): https://soakplanet.com/springs/hot-creek-geological-site
+- Goldbug Hot Springs (Salmon, ID): https://soakplanet.com/springs/goldbug-hot-springs
+- Kirkham Hot Springs (Lowman, ID): https://soakplanet.com/springs/kirkham-hot-springs
+- Lava Hot Springs (Lava Hot Springs, ID): https://soakplanet.com/springs/lava-hot-springs
+- Chena Hot Springs (Fairbanks, AK): https://soakplanet.com/springs/chena-hot-springs
+- Benton Hot Springs (Benton, CA): https://soakplanet.com/springs/benton-hot-springs
+- Norris Hot Springs (Norris, MT): https://soakplanet.com/springs/norris-hot-springs
+- Boiling River (Yellowstone National Park, WY): https://soakplanet.com/springs/boiling-river-yellowstone
+- Bathhouse Row (Hot Springs, AR): https://soakplanet.com/springs/hot-springs-arkansas
+- Glenwood Hot Springs Pool (Glenwood Springs, CO): https://soakplanet.com/springs/glenwood-hot-springs
+- The Springs Resort (Pagosa Springs, CO): https://soakplanet.com/springs/pagosa-springs
+- Riverbend Hot Springs (Truth or Consequences, NM): https://soakplanet.com/springs/truth-or-consequences
+- Olympic Hot Springs (Olympic National Park, WA): https://soakplanet.com/springs/olympic-hot-springs
+- Sol Duc Hot Springs Resort (Olympic National Park, WA): https://soakplanet.com/springs/sol-duc-hot-springs
+- Breitenbush Hot Springs (Detroit, OR): https://soakplanet.com/springs/breitenbush-hot-springs
+- McCredie Hot Springs (Oakridge, OR): https://soakplanet.com/springs/mccredie-hot-springs
+- Terwilliger (Cougar) Hot Springs (Blue River, OR): https://soakplanet.com/springs/terwilliger-hot-springs
+- Bagby Hot Springs (Estacada, OR): https://soakplanet.com/springs/bagby-hot-springs
+- Mystic Hot Springs (Monroe, UT): https://soakplanet.com/springs/mystic-hot-springs
+- Fifth Water Hot Springs (Spanish Fork, UT): https://soakplanet.com/springs/fifth-water-hot-springs
+- Homestead Crater (Midway, UT): https://soakplanet.com/springs/homestead-crater
+- Ten Thousand Waves (Santa Fe, NM): https://soakplanet.com/springs/ten-thousand-waves
+- Sierra Hot Springs (Sierraville, CA): https://soakplanet.com/springs/sierra-hot-springs
+- Deep Creek Hot Springs (Apple Valley, CA): https://soakplanet.com/springs/deep-creek-hot-springs
+- Orvis Hot Springs (Ridgway, CO): https://soakplanet.com/springs/orvis-hot-springs
+- Cottonwood Hot Springs (Buena Vista, CO): https://soakplanet.com/springs/cottonwood-hot-springs
+- Jerry Johnson Hot Springs (Lowell, ID): https://soakplanet.com/springs/jerry-johnson-hot-springs
+- Burgdorf Hot Springs (McCall, ID): https://soakplanet.com/springs/burgdorf-hot-springs
+- Wiesbaden Hot Springs (Ouray, CO): https://soakplanet.com/springs/wiesbaden-hot-springs
+- Jemez Hot Springs (Jemez Springs, NM): https://soakplanet.com/springs/jemez-hot-springs
+- San Antonio Hot Springs (Jemez Springs, NM): https://soakplanet.com/springs/san-antonio-hot-springs
+- Manby (Stagecoach) Hot Springs (Taos, NM): https://soakplanet.com/springs/manby-hot-springs
+- Umpqua Hot Springs (Idleyld Park, OR): https://soakplanet.com/springs/umpqua-hot-springs
+- Belknap Hot Springs (McKenzie Bridge, OR): https://soakplanet.com/springs/belknap-hot-springs
+- Miracle Hot Springs (Buhl, ID): https://soakplanet.com/springs/miracle-hot-springs
+- Conundrum Hot Springs (Aspen, CO): https://soakplanet.com/springs/conundrum-hot-springs
+- Mount Princeton Hot Springs (Nathrop, CO): https://soakplanet.com/springs/mount-princeton-hot-springs
+- Indian Hot Springs (Idaho Springs, CO): https://soakplanet.com/springs/indian-hot-springs
+- Keough Hot Springs (Bishop, CA): https://soakplanet.com/springs/keough-hot-springs
+- Carson Hot Springs Resort (Carson, WA): https://soakplanet.com/springs/carson-hot-springs
+- Scenic Hot Springs (Skykomish, WA): https://soakplanet.com/springs/scenic-hot-springs
+- Tolovana Hot Springs (Fairbanks, AK): https://soakplanet.com/springs/tolovana-hot-springs
+- Circle Hot Springs (Central, AK): https://soakplanet.com/springs/circle-hot-springs
+- Manley Hot Springs (Manley Hot Springs, AK): https://soakplanet.com/springs/manley-hot-springs
+- Tolovana Hot Springs (Fairbanks, AK): https://soakplanet.com/springs/tolovana-hot-springs-ak
+- Baranof Warm Springs (Baranof Island, AK): https://soakplanet.com/springs/baranof-warm-springs
+- Arizona (Ringbolt) Hot Springs (Near Hoover Dam, AZ): https://soakplanet.com/springs/ringbolt-hot-springs
+- Castle Hot Springs (Morristown, AZ): https://soakplanet.com/springs/castle-hot-springs
+- El Dorado Hot Springs (Tonopah, AZ): https://soakplanet.com/springs/el-dorado-hot-springs
+- Verde Hot Springs (Camp Verde, AZ): https://soakplanet.com/springs/verde-hot-springs
+- Hot Well Dunes (Safford, AZ): https://soakplanet.com/springs/hot-well-dunes
+- Spencer Hot Springs (Austin, NV): https://soakplanet.com/springs/spencer-hot-springs
+- Trego Hot Springs (Gerlach, NV): https://soakplanet.com/springs/trego-hot-springs
+- Soldier Meadows Hot Springs (Orovada, NV): https://soakplanet.com/springs/soldier-meadows-hot-springs
+- Twelve Mile Hot Springs (Wells, NV): https://soakplanet.com/springs/twelve-mile-hot-springs
+- Ash Springs (Alamo, NV): https://soakplanet.com/springs/ash-springs
+- Ruby Valley Hot Springs (Elko, NV): https://soakplanet.com/springs/ruby-valley-hot-springs
+- Fish Lake Valley Hot Well (Dyer, NV): https://soakplanet.com/springs/fish-lake-valley-hot-well
+- Carson Hot Springs (Carson City, NV): https://soakplanet.com/springs/carson-hot-springs-nv
+- Bog Hot Springs (Denio Junction, NV): https://soakplanet.com/springs/bog-hot-springs
+- Reese River Hot Springs (Austin, NV): https://soakplanet.com/springs/reese-river-hot-springs
+- Chico Hot Springs (Pray, MT): https://soakplanet.com/springs/chico-hot-springs
+- Lolo Hot Springs (Lolo, MT): https://soakplanet.com/springs/lolo-hot-springs
+- Norris Hot Springs (Norris, MT): https://soakplanet.com/springs/norris-hot-springs
+- Elkhorn Hot Springs (Polaris, MT): https://soakplanet.com/springs/elkhorn-hot-springs
+- Sleeping Buffalo Hot Springs (Saco, MT): https://soakplanet.com/springs/sleeping-buffalo-hot-springs
+- Wild Horse Hot Springs (Hot Springs, MT): https://soakplanet.com/springs/wild-horse-hot-springs
+- Boulder Hot Springs (Boulder, MT): https://soakplanet.com/springs/boulder-hot-springs
+- Potosi Hot Springs (Pony, MT): https://soakplanet.com/springs/potosi-hot-springs
+- Remington Hot Springs (Lake Isabella, CA): https://soakplanet.com/springs/remington-hot-springs
+- Saline Valley Hot Springs (Death Valley, CA): https://soakplanet.com/springs/saline-valley-hot-springs
+- Sespe Hot Springs (Ojai, CA): https://soakplanet.com/springs/sespe-hot-springs
+- Tecopa Hot Springs (Tecopa, CA): https://soakplanet.com/springs/tecopa-hot-springs
+- Grover Hot Springs (Markleeville, CA): https://soakplanet.com/springs/grover-hot-springs
+- Mercey Hot Springs (Firebaugh, CA): https://soakplanet.com/springs/mercey-hot-springs
+- Vichy Springs (Ukiah, CA): https://soakplanet.com/springs/vichy-springs
+- Harbin Hot Springs (Middletown, CA): https://soakplanet.com/springs/harbin-hot-springs
+- Calistoga Spa Hot Springs (Calistoga, CA): https://soakplanet.com/springs/calistoga-spa-hot-springs
+- Avila Hot Springs (Avila Beach, CA): https://soakplanet.com/springs/avila-hot-springs
+- Tassajara Hot Springs (Carmel Valley, CA): https://soakplanet.com/springs/tassajara-hot-springs
+- Mono Hot Springs (Mono Hot Springs, CA): https://soakplanet.com/springs/mono-hot-springs
+- Crab Cooker Hot Springs (Mammoth Lakes, CA): https://soakplanet.com/springs/crab-cooker-hot-springs
+- Desert Hot Springs (Desert Hot Springs, CA): https://soakplanet.com/springs/desert-hot-springs
+- Gaviota Hot Springs (Gaviota, CA): https://soakplanet.com/springs/gaviota-hot-springs
+- Beverly Hot Springs (Los Angeles, CA): https://soakplanet.com/springs/beverly-hot-springs
+- Jordan Hot Springs (Sequoia National Forest, CA): https://soakplanet.com/springs/jordan-hot-springs
+- Penny Hot Springs (Redstone, CO): https://soakplanet.com/springs/penny-hot-springs
+- Iron Mountain Hot Springs (Glenwood Springs, CO): https://soakplanet.com/springs/iron-mountain-hot-springs
+- Hot Sulphur Springs (Hot Sulphur Springs, CO): https://soakplanet.com/springs/hot-sulphur-springs
+- Radium Hot Springs (Kremmling, CO): https://soakplanet.com/springs/radium-hot-springs
+- Faywood Hot Springs (Dwyer, NM): https://soakplanet.com/springs/faywood-hot-springs
+- Spence Hot Springs (Jemez Springs, NM): https://soakplanet.com/springs/spence-hot-springs
+- McCauley Hot Springs (Jemez Springs, NM): https://soakplanet.com/springs/mccauley-hot-springs
+- Montezuma Hot Springs (Montezuma, NM): https://soakplanet.com/springs/montezuma-hot-springs
+- Burgdorf Hot Springs (McCall, ID): https://soakplanet.com/springs/burgdorf-hot-springs
+- Gold Fork Hot Springs (Donnelly, ID): https://soakplanet.com/springs/gold-fork-hot-springs
+- Pine Flats Hot Springs (Lowman, ID): https://soakplanet.com/springs/pine-flats-hot-springs
+- Sunbeam Hot Springs (Stanley, ID): https://soakplanet.com/springs/sunbeam-hot-springs
+- Boat Box Hot Spring (Lowman, ID): https://soakplanet.com/springs/boat-box-hot-spring
+- Green Canyon Hot Springs (Newdale, ID): https://soakplanet.com/springs/green-canyon-hot-springs
+- Stanley Hot Springs (Stanley, ID): https://soakplanet.com/springs/stanley-hot-springs
+- Silver Creek Hot Spring (Garden Valley, ID): https://soakplanet.com/springs/silver-creek-hot-spring
+- Alvord Hot Springs (Fields, OR): https://soakplanet.com/springs/alvord-hot-springs
+- Umpqua Hot Springs (Roseburg, OR): https://soakplanet.com/springs/umpqua-hot-springs
+- Summer Lake Hot Springs (Paisley, OR): https://soakplanet.com/springs/summer-lake-hot-springs
+- Belknap Hot Springs (McKenzie Bridge, OR): https://soakplanet.com/springs/belknap-hot-springs
+- Crystal Crane Hot Springs (Burns, OR): https://soakplanet.com/springs/crystal-crane-hot-springs
+- Deer Creek Hot Springs (McKenzie Bridge, OR): https://soakplanet.com/springs/deer-creek-hot-springs
+- Antelope Hot Springs (Lakeview, OR): https://soakplanet.com/springs/antelope-hot-springs
+- Fifth Water Hot Springs (Diamond Fork) (Spanish Fork, UT): https://soakplanet.com/springs/fifth-water-hot-springs
+- Meadow Hot Springs (Meadow, UT): https://soakplanet.com/springs/meadow-hot-springs
+- Baker Hot Springs (Delta, UT): https://soakplanet.com/springs/baker-hot-springs
+- Homestead Crater (Midway, UT): https://soakplanet.com/springs/homestead-crater
+- Crystal Hot Springs (Honeyville, UT): https://soakplanet.com/springs/crystal-hot-springs-ut
+- Goldmyer Hot Springs (North Bend, WA): https://soakplanet.com/springs/goldmyer-hot-springs
+- Scenic Hot Springs (Scenic, WA): https://soakplanet.com/springs/scenic-hot-springs
+- Carson Hot Springs (Carson, WA): https://soakplanet.com/springs/carson-hot-springs
+- Hot Springs State Park (Thermopolis, WY): https://soakplanet.com/springs/hot-springs-state-park
+- Granite Hot Springs (Jackson, WY): https://soakplanet.com/springs/granite-hot-springs-wy
+- Huckleberry Hot Springs (Flagg Ranch, WY): https://soakplanet.com/springs/huckleberry-hot-springs
+- Astoria Hot Springs (Jackson, WY): https://soakplanet.com/springs/astoria-hot-springs
+- Saratoga Hot Springs Resort (Saratoga, WY): https://soakplanet.com/springs/saratoga-hot-springs-resort
+- Warm Mineral Springs (North Port, FL): https://soakplanet.com/springs/warm-mineral-springs-fl
+- Warm Springs (Warm Springs, GA): https://soakplanet.com/springs/warm-springs-ga
+- Berkeley Springs State Park (Berkeley Springs, WV): https://soakplanet.com/springs/berkeley-springs-state-park
+- Hot Springs SD (Evans Plunge) (Hot Springs, SD): https://soakplanet.com/springs/evans-plunge-sd
+- Hot Springs VA (The Omni Homestead) (Hot Springs, VA): https://soakplanet.com/springs/omni-homestead-hot-springs-va
+- Chinati Hot Springs (Ruidosa, TX): https://soakplanet.com/springs/chinati-hot-springs
+- Big Bend Hot Springs (Big Bend National Park, TX): https://soakplanet.com/springs/big-bend-hot-springs
+- Esalen Hot Springs (Big Sur, CA): https://soakplanet.com/springs/esalen-hot-springs
+- Travertine Hot Springs (Bridgeport, CA): https://soakplanet.com/springs/travertine-hot-springs-bridgeport
+- Wilbur Hot Springs (Williams, CA): https://soakplanet.com/springs/wilbur-hot-springs-williams
+- Big Caliente Hot Springs (Santa Barbara, CA): https://soakplanet.com/springs/big-caliente-hot-springs
+- Hot Creek (Mammoth Lakes, CA): https://soakplanet.com/springs/hot-creek-mammoth
+- Matilija Hot Springs (Ojai, CA): https://soakplanet.com/springs/matilija-hot-springs
+- Paso Robles Hot Springs (Paso Robles, CA): https://soakplanet.com/springs/paso-robles-hot-springs
+- Ojai Hot Springs (Ojai, CA): https://soakplanet.com/springs/ojai-hot-springs
+- Miracle Hot Springs (Bakersfield, CA): https://soakplanet.com/springs/miracle-hot-springs-bakersfield
+- Palm Springs Hot Springs (Palm Springs, CA): https://soakplanet.com/springs/palm-springs-hot-springs
+- White Point Hot Springs (San Pedro, CA): https://soakplanet.com/springs/white-point-hot-springs
+- Montecito Hot Springs (Santa Barbara, CA): https://soakplanet.com/springs/montecito-hot-springs
+- Gilroy Yamato Hot Springs (Gilroy, CA): https://soakplanet.com/springs/gilroy-yamato-hot-springs
+- San Juan Hot Springs (San Juan Capistrano, CA): https://soakplanet.com/springs/san-juan-hot-springs
+- Murrieta Hot Springs (Murrieta, CA): https://soakplanet.com/springs/murrieta-hot-springs
+- Burgdorf Hot Springs (McCall, ID): https://soakplanet.com/springs/burgdorf-hot-springs-mccall
+- Kirkham Hot Springs (Lowman, ID): https://soakplanet.com/springs/kirkham-hot-springs-lowman
+- Gold Fork Hot Springs (Donnelly, ID): https://soakplanet.com/springs/gold-fork-hot-springs-donnelly
+- Heise Hot Springs (Ririe, ID): https://soakplanet.com/springs/heise-hot-springs
+- Green Canyon Hot Springs (Newdale, ID): https://soakplanet.com/springs/green-canyon-hot-springs-newdale
+- Pine Flat Hot Springs (Featherville, ID): https://soakplanet.com/springs/pine-flat-hot-springs
+- Sunflower Hot Springs (Atlanta, ID): https://soakplanet.com/springs/sunflower-hot-springs
+- Ahalanui Hot Pond (Pahoa, HI): https://soakplanet.com/springs/ahalanui-hot-pond
+- Pohoiki Warm Spring (Pahoa, HI): https://soakplanet.com/springs/pohoiki-warm-spring
+- Hot Springs NC (Hot Springs, NC): https://soakplanet.com/springs/hot-springs-nc
+- Lebanon Springs NY (New Lebanon, NY): https://soakplanet.com/springs/lebanon-springs-ny
+- West Baden Springs IN (West Baden Springs, IN): https://soakplanet.com/springs/west-baden-springs-in
+- Little Hot Springs IL (Okawville, IL): https://soakplanet.com/springs/original-springs-il
+- Gold Strike Hot Springs (Boulder City, AZ): https://soakplanet.com/springs/gold-strike-hot-springs-az
+- Alhambra Hot Springs (Clancy, MT): https://soakplanet.com/springs/alhambra-hot-springs-mt
+- Barkells Hot Springs (Silver Star, MT): https://soakplanet.com/springs/barkells-hot-springs-mt
+- Big Hole Hot Springs (Jackson, MT): https://soakplanet.com/springs/big-hole-hot-springs-mt
+- Broadwater Hot Springs (Helena, MT): https://soakplanet.com/springs/broadwater-hot-springs-mt
+- Camas Hot Springs (Hot Springs, MT): https://soakplanet.com/springs/camas-hot-springs-mt
+- Corwin Hot Springs (Emigrant, MT): https://soakplanet.com/springs/corwin-hot-springs-mt
+- Fairmont Hot Springs (Gregson) (Fairmont, MT): https://soakplanet.com/springs/gregson-hot-springs-mt
+- Hunters Hot Springs (Emigrant, MT): https://soakplanet.com/springs/hunters-hot-springs-mt
+- Medicine Rock Hot Springs (Toston, MT): https://soakplanet.com/springs/medicine-rock-hot-springs-mt
+- Pipestone Hot Springs (Whitehall, MT): https://soakplanet.com/springs/pipestone-hot-springs-mt
+- Pullers Hot Springs (Alberton, MT): https://soakplanet.com/springs/pullers-hot-springs-mt
+- Sleeping Child Hot Springs (Hamilton, MT): https://soakplanet.com/springs/sleeping-child-hot-springs-mt
+- White Sulphur Springs (White Sulphur Springs, MT): https://soakplanet.com/springs/white-sulphur-springs-mt
+- Zeigler Hot Springs (Deer Lodge, MT): https://soakplanet.com/springs/zeigler-hot-springs-mt
+- Bartine Hot Springs (Eureka, NV): https://soakplanet.com/springs/bartine-hot-springs-nv
+- Bowers Mansion Hot Springs (New Washoe City, NV): https://soakplanet.com/springs/bowers-mansion-hot-springs-nv
+- Crescent View Hot Springs (Lund, NV): https://soakplanet.com/springs/crescent-view-hot-springs-nv
+- Crystal Springs (Hiko, NV): https://soakplanet.com/springs/crystal-springs-nv
+- Dry Suzie Hot Springs (Gerlach, NV): https://soakplanet.com/springs/dry-suzie-hot-springs-nv
+- Dyke Hot Springs (Orovada, NV): https://soakplanet.com/springs/dyke-hot-springs-nv
+- Elko Hot Hole (Elko, NV): https://soakplanet.com/springs/elko-hot-hole-nv
+- Fly Geyser (Gerlach, NV): https://soakplanet.com/springs/fly-geyser-nv
+- Hot Creek Springs (Nyala, NV): https://soakplanet.com/springs/hot-creek-springs-nv
+- Hyder Hot Springs (Carlin, NV): https://soakplanet.com/springs/hyder-hot-springs-nv
+- Jersey Valley Hot Springs (Mill City, NV): https://soakplanet.com/springs/jersey-valley-hot-springs-nv
+- Panaca Warm Springs (Panaca, NV): https://soakplanet.com/springs/panaca-warm-springs-nv
+- Paradise Valley Hot Spring (Paradise Valley, NV): https://soakplanet.com/springs/paradise-valley-hot-springs-nv
+- Rainbow Hot Springs (Denio Junction, NV): https://soakplanet.com/springs/rainbow-hot-springs-nv
+- Rogers Warm Spring (Overton, NV): https://soakplanet.com/springs/rogers-warm-spring-nv
+- Steamboat Hot Springs (Reno, NV): https://soakplanet.com/springs/steamboat-hot-springs-nv
+- Virgin Valley Hot Springs (Denio Junction, NV): https://soakplanet.com/springs/virgin-valley-hot-springs-nv
+- Bumpass Hell (Mineral, CA): https://soakplanet.com/springs/bumpass-hell-ca
+- Campbell Hot Springs (Sierraville, CA): https://soakplanet.com/springs/campbell-hot-springs-ca
+- Dirty Socks Hot Springs (Olancha, CA): https://soakplanet.com/springs/dirty-socks-hot-springs-ca
+- Los Encinos Hot Springs (Encino, CA): https://soakplanet.com/springs/encino-hot-springs-ca
+- Franklin Hot Springs (Paso Robles, CA): https://soakplanet.com/springs/franklin-hot-springs-ca
+- Long Valley Caldera Hot Springs (Mammoth Lakes, CA): https://soakplanet.com/springs/long-valley-caldera-hot-springs-ca
+- Scovern Hot Springs (Warner Springs, CA): https://soakplanet.com/springs/scovern-hot-springs-ca
+- Willett Hot Springs (Lucia, CA): https://soakplanet.com/springs/willett-hot-springs-ca
+- Buckhorn Mineral Wells (Mesa, AZ): https://soakplanet.com/springs/buckhorn-hot-springs-az
+- Indian Hot Springs (Eden, AZ): https://soakplanet.com/springs/indian-hot-springs-az
+- Pumpkin Spring (Grand Canyon, AZ): https://soakplanet.com/springs/pumpkin-spring-az
+- Roper Lake Hot Spring (Safford, AZ): https://soakplanet.com/springs/roper-lake-hot-springs-az
+- Sheep Bridge Hot Springs (Carefree, AZ): https://soakplanet.com/springs/sheep-bridge-hot-springs-az
+- Hot Lake Springs (La Grande, OR): https://soakplanet.com/springs/hot-lake-springs-or
+- Mickey Hot Springs (Fields, OR): https://soakplanet.com/springs/mickey-hot-springs-or
+- Ferris Fork Hot Springs (Yellowstone National Park, WY): https://soakplanet.com/springs/ferris-fork-hot-springs-wy
+- Grand Prismatic Spring (Yellowstone National Park, WY): https://soakplanet.com/springs/grand-prismatic-spring-wy
+- Mammoth Hot Springs (Yellowstone National Park, WY): https://soakplanet.com/springs/mammoth-hot-springs-wy
+- Ouray Hot Springs Pool (Ouray, CO): https://soakplanet.com/springs/ouray-hot-springs-pool-co
+- Pagosa Hot Springs (The Mother Spring) (Pagosa Springs, CO): https://soakplanet.com/springs/pagosa-hot-springs-co
+- Gamma Hot Springs (Glacier, WA): https://soakplanet.com/springs/gamma-hot-springs-wa
+- Original Springs Hotel & Bathhouse (Okawville, IL): https://soakplanet.com/springs/okawville-hot-springs
+- West Baden Springs Hotel (West Baden Springs, IN): https://soakplanet.com/springs/west-baden-springs
+- Akutan Hot Springs (Akutan, AK): https://soakplanet.com/springs/akutan-hot-springs
+- Chief Shakes Hot Springs (Wrangell, AK): https://soakplanet.com/springs/chief-shakes-hot-springs
+- Hutlinana Hot Springs (Minto, AK): https://soakplanet.com/springs/hutlinana-hot-springs
+- Kanuti Hot Springs (Bettles, AK): https://soakplanet.com/springs/kanuti-hot-springs
+- Buckhorn Mineral Wells (Mesa, AZ): https://soakplanet.com/springs/buckhorn-mineral-wells
+- Gold Strike Hot Springs (Boulder City, AZ): https://soakplanet.com/springs/gold-strike-hot-springs
+- Roper Lake Hot Spring (Safford, AZ): https://soakplanet.com/springs/roper-lake-hot-springs
+- Sheep Bridge Hot Springs (Cave Creek, AZ): https://soakplanet.com/springs/sheep-bridge-hot-springs
+- Tonopah Hot Springs (Tonopah, AZ): https://soakplanet.com/springs/tonopah-hot-springs-az
+- Agua Caliente County Park (Julian, CA): https://soakplanet.com/springs/agua-caliente-county-park
+- Antero Hot Springs Cabins (Buena Vista, CO): https://soakplanet.com/springs/antero-hot-springs-cabins
+- California Hot Springs Resort (California Hot Springs, CA): https://soakplanet.com/springs/california-hot-springs-resort
+- Challis Hot Springs (Challis, ID): https://soakplanet.com/springs/challis-hot-springs
+- Dakota Hot Springs (Penrose, CO): https://soakplanet.com/springs/dakota-hot-springs
+- Drakesbad Guest Ranch (Chester, CA): https://soakplanet.com/springs/drakesbad-guest-ranch
+- Fairmont Hot Springs Resort (Fairmont, MT): https://soakplanet.com/springs/fairmont-hot-springs-resort-mt
+- Glen Ivy Hot Springs (Corona, CA): https://soakplanet.com/springs/glen-ivy-hot-springs
+- Gila Hot Springs Ranch (Gila Hot Springs, NM): https://soakplanet.com/springs/gila-hot-springs-ranch
+- Golden Haven Hot Springs (Calistoga, CA): https://soakplanet.com/springs/golden-haven-hot-springs
+- Hope Springs Resort (Desert Hot Springs, CA): https://soakplanet.com/springs/hope-springs-resort
+- Indian Hot Springs (Sierra Blanca, TX): https://soakplanet.com/springs/indian-hot-springs-tx
+- Indian Springs Resort & Spa (Calistoga, CA): https://soakplanet.com/springs/indian-springs-resort-ca
+- Jackson Hot Springs Lodge (Jackson, MT): https://soakplanet.com/springs/jackson-hot-springs-lodge-mt
+- Jackson Wellsprings (Ashland, OR): https://soakplanet.com/springs/jackson-wellsprings-or
+- Joyful Journey Hot Springs (Moffat, CO): https://soakplanet.com/springs/joyful-journey-hot-springs
+- Kah-Nee-Ta Hot Springs (Warm Springs, OR): https://soakplanet.com/springs/kah-nee-ta-hot-springs
+- La Paloma Hot Springs & Spa (Truth or Consequences, NM): https://soakplanet.com/springs/la-paloma-hot-springs
+- Lost Trail Hot Springs Resort (Leadore, ID): https://soakplanet.com/springs/lost-trail-hot-springs
+- Miracle Springs Resort & Spa (Desert Hot Springs, CA): https://soakplanet.com/springs/miracle-springs-resort
+- Nat-Soo-Pah Hot Springs (Hollister, ID): https://soakplanet.com/springs/nat-soo-pah-hot-springs
+- Old Town Hot Springs (Steamboat Springs, CO): https://soakplanet.com/springs/old-town-hot-springs
+- Orr Hot Springs (Ukiah, CA): https://soakplanet.com/springs/orr-hot-springs
+- Riverbend Hot Springs (Truth or Consequences, NM): https://soakplanet.com/springs/riverbend-hot-springs
+- Roman Spa Hot Springs Resort (Calistoga, CA): https://soakplanet.com/springs/roman-spa-hot-springs
+- Safety Harbor Resort & Spa (Safety Harbor, FL): https://soakplanet.com/springs/safety-harbor-resort
+- Solage Calistoga (Calistoga, CA): https://soakplanet.com/springs/solage-calistoga
+- Stewart Mineral Springs (Weed, CA): https://soakplanet.com/springs/stewart-mineral-hot-springs
+- Sycamore Mineral Springs Resort (San Luis Obispo, CA): https://soakplanet.com/springs/sycamore-mineral-springs
+- The Springs Resort & Spa (Pagosa Springs, CO): https://soakplanet.com/springs/the-springs-resort-pagosa
+- Two Bunch Palms Resort & Spa (Desert Hot Springs, CA): https://soakplanet.com/springs/two-bunch-palms-resort
+- Valley View Hot Springs (Moffat, CO): https://soakplanet.com/springs/valley-view-hot-springs
+- Veyo Pool Resort (Veyo, UT): https://soakplanet.com/springs/veyo-pool
+- Zion Canyon Hot Springs (La Verkin, UT): https://soakplanet.com/springs/zion-canyon-hot-springs
+- Bozeman Hot Springs (Bozeman, MT): https://soakplanet.com/springs/bozeman-hot-springs
+- Box Canyon Lodge & Hot Springs (Ouray, CO): https://soakplanet.com/springs/box-canyon-lodge-hot-springs
+- Durango Hot Springs Resort & Spa (Durango, CO): https://soakplanet.com/springs/durango-hot-springs
+- Avalanche Ranch Hot Springs (Redstone, CO): https://soakplanet.com/springs/avalanche-ranch-hot-springs
+- Mundo Hot Springs (Buhl, ID): https://soakplanet.com/springs/mundo-hot-springs
+- Downata Hot Springs (Downey, ID): https://soakplanet.com/springs/downata-hot-springs
+- Desert Reef Hot Spring (Florence, CO): https://soakplanet.com/springs/desert-reef-hot-spring
+- Quapaw Baths & Spa (Hot Springs, AR): https://soakplanet.com/springs/quapaw-baths
+- Buckstaff Bathhouse (Hot Springs, AR): https://soakplanet.com/springs/buckstaff-bathhouse
+- Barton Springs Pool (Austin, TX): https://soakplanet.com/springs/barton-springs-pool
+- Capon Springs & Farms (Capon Springs, WV): https://soakplanet.com/springs/capon-springs
+- The Greenbrier (White Sulphur Springs, WV): https://soakplanet.com/springs/the-greenbrier
+- Omni Bedford Springs Resort (Bedford, PA): https://soakplanet.com/springs/omni-bedford-springs
+- Trimble Spa & Natural Hot Springs (Durango, CO): https://soakplanet.com/springs/trimble-hot-springs
+- Waunita Hot Springs Ranch (Gunnison, CO): https://soakplanet.com/springs/waunita-hot-springs
+- Splashland Hot Springs (Alamosa, CO): https://soakplanet.com/springs/splashland-hot-springs
+- Sand Dunes Swimming Pool (Hooper, CO): https://soakplanet.com/springs/sand-dunes-swimming-pool
+- Whitmore Hot Springs (Mammoth Lakes, CA): https://soakplanet.com/springs/whitmore-hot-springs
+- Roosevelt Baths & Spa (Saratoga Springs, NY): https://soakplanet.com/springs/roosevelt-baths-spa
+- Fountain of Youth Spa (Niland, CA): https://soakplanet.com/springs/fountains-of-youth-spa
+- Banbury Hot Springs (Buhl, ID): https://soakplanet.com/springs/banbury-hot-springs
+- SunWater Spa (Manitou Springs, CO): https://soakplanet.com/springs/sunwater-spa
+- Lithia Springs Resort (Lithia Springs, GA): https://soakplanet.com/springs/lithia-springs-resort-ga

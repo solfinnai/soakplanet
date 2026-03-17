@@ -1,0 +1,70 @@
+# SoakPlanet - The World's Hot Springs Directory
+> Every hot spring in America. Mapped, reviewed, and ready for you.
+
+## About
+SoakPlanet is the most comprehensive hot springs directory in the United States, featuring 284 hot springs across 25 states. We provide detailed information including temperatures, pricing, accessibility, amenities, and visitor tips for every thermal spring.
+
+## Key Pages
+- Homepage: https://soakplanet.com/
+- All Springs: https://soakplanet.com/springs
+- About: https://soakplanet.com/about
+
+## States Covered (25)
+- AK: https://soakplanet.com/states/ak
+- AR: https://soakplanet.com/states/ar
+- AZ: https://soakplanet.com/states/az
+- CA: https://soakplanet.com/states/ca
+- CO: https://soakplanet.com/states/co
+- FL: https://soakplanet.com/states/fl
+- GA: https://soakplanet.com/states/ga
+- HI: https://soakplanet.com/states/hi
+- ID: https://soakplanet.com/states/id
+- IL: https://soakplanet.com/states/il
+- IN: https://soakplanet.com/states/in
+- MT: https://soakplanet.com/states/mt
+- NC: https://soakplanet.com/states/nc
+- NM: https://soakplanet.com/states/nm
+- NV: https://soakplanet.com/states/nv
+- NY: https://soakplanet.com/states/ny
+- OR: https://soakplanet.com/states/or
+- PA: https://soakplanet.com/states/pa
+- SD: https://soakplanet.com/states/sd
+- TX: https://soakplanet.com/states/tx
+- UT: https://soakplanet.com/states/ut
+- VA: https://soakplanet.com/states/va
+- WA: https://soakplanet.com/states/wa
+- WV: https://soakplanet.com/states/wv
+- WY: https://soakplanet.com/states/wy
+
+## Spring Count by State
+- AK: 10 springs
+- AR: 3 springs
+- AZ: 16 springs
+- CA: 64 springs
+- CO: 31 springs
+- FL: 2 springs
+- GA: 2 springs
+- HI: 2 springs
+- ID: 27 springs
+- IL: 2 springs
+- IN: 2 springs
+- MT: 26 springs
+- NC: 1 springs
+- NM: 13 springs
+- NV: 27 springs
+- NY: 2 springs
+- OR: 17 springs
+- PA: 1 springs
+- SD: 1 springs
+- TX: 4 springs
+- UT: 10 springs
+- VA: 1 springs
+- WA: 8 springs
+- WV: 3 springs
+- WY: 9 springs
+
+## Data Coverage
+- Total Springs: 284
+- States: 25
+- Information per spring: name, location, temperature, type (natural/developed), difficulty, price range, best season, crowd level, amenities, description, tips
+- Updated: March 2026
