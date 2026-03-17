@@ -39,3 +39,22 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Secrets - never commit scripts with API keys
+scripts/fetch-photos.mjs
+scripts/fetch-reviews.mjs
+scripts/fetch-photos-fixed.mjs
+scripts/fetch-multi-photos.mjs
+scripts/inject-photos.mjs
+scripts/inject-reviews.mjs
+scripts/inject-multi-photos.mjs
+scripts/enrich-*.mjs
+scripts/fix-*.mjs
+scripts/*-log*.txt
+scripts/*-progress.json
+scripts/enriched-places.json
+scripts/photo-urls.json
+scripts/reviews-data.json
+scripts/clinic-photos.json
+scripts/commercial-springs.json
+
